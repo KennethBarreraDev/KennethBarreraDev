@@ -7,6 +7,9 @@
 
 <!-- Responsive Action Bar (Wraps naturally on mobile) -->
 <p align="center">
+  <a href="https://kenneth-barrera-cv.web.app/" target="_blank">
+    <img src="https://img.shields.io/badge/CV-View_Online-3B82F6?style=for-the-badge&logo=readthedocs&logoColor=white" alt="CV / Resume" />
+  </a>
   <a href="https://www.linkedin.com/in/kenneth-osvaldo-barrera-orozco-623578250/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
@@ -113,6 +116,9 @@
 <br/><br/>
 
 <p align="center">
+  <a href="https://kenneth-barrera-cv.web.app/" target="_blank">
+    <img src="https://img.shields.io/badge/View_My_CV-3B82F6?style=for-the-badge&logo=readthedocs&logoColor=white" alt="CV / Resume" />
+  </a>
   <a href="https://www.linkedin.com/in/kenneth-osvaldo-barrera-orozco-623578250/" target="_blank">
     <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
